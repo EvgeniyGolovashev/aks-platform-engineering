@@ -6,7 +6,7 @@ terraform {
     }
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 3.117"
+      version = "~> 4.42"
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
